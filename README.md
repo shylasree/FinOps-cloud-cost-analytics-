@@ -30,3 +30,21 @@ across AWS, Azure and Google Cloud.
 
 Project Initialization
 A data analytics project 
+# FinOpsFlow — Multi-Cloud Cost Analytics Pipeline
+
+A remote internship project built with **Python, DuckDB, Parquet, and Matplotlib** to transform raw multi-cloud billing data into the FOCUS-aligned format, run SQL cost analytics, and generate visual cost reports.
+
+## Architecture & Workflow
+1. **Data Ingestion & Transformation (`src/transform_to_parquet.py`)**
+   - Converts AWS, Azure, and GCP billing records into `data/processed/focus_cloud_costs.parquet`.
+2. **SQL Analytics (`DuckDB`)**
+   - Queries Parquet files directly for cloud provider totals, usage trends, and cost-per-user metrics.
+3. **Visualization (`src/visualize_costs.py`)**
+   - Generates `reports/charts/cost_by_provider.png` and `reports/charts/daily_cost_trend.png`.
+
+## How to Run
+```powershell
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+pip install -r requirements.txt
+python src/visualize_costs.py
