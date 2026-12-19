@@ -3,3 +3,5 @@ __pycache__/
 *.duckdb
 *.duckdb.wal
 .env
+data/raw/*.csv
+data/processed/*.parquet
