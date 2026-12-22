@@ -52,3 +52,12 @@ python src/visualize_costs.py
 Run all pipeline steps (data generation, Parquet conversion, DuckDB analytics, anomaly detection, and reporting) in one command:
 ```bash
 python src/run_pipeline.py
+## Project Structure
+- `src/generate_sample_data.py` – Generates synthetic cloud billing data
+- `src/transform_to_parquet.py` – Converts raw CSV billing data to FOCUS Parquet
+- `src/analyze_costs_duckdb.py` – Runs DuckDB SQL cost analytics
+- `src/visualize_costs.py` – Creates Matplotlib cost visualizations
+- `src/detect_anomalies.py` – Flags daily cost anomalies using DuckDB
+- `src/generate_report.py` – Generates automated Markdown summary reports
+- `src/run_pipeline.py` – Runs the full end-to-end FinOpsFlow pipeline
+-
