@@ -48,3 +48,7 @@ python -m venv .venv
 .\.venv\Scripts\Activate.ps1
 pip install -r requirements.txt
 python src/visualize_costs.py
+## Running the Full Pipeline
+Run all pipeline steps (data generation, Parquet conversion, DuckDB analytics, anomaly detection, and reporting) in one command:
+```bash
+python src/run_pipeline.py
