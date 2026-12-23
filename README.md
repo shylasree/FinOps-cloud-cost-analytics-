@@ -61,3 +61,8 @@ python src/run_pipeline.py
 - `src/generate_report.py` – Generates automated Markdown summary reports
 - `src/run_pipeline.py` – Runs the full end-to-end FinOpsFlow pipeline
 -
+## Validation & Local Verification
+Before pushing daily updates, verify dependencies and end-to-end execution:
+```bash
+pip install -r requirements.txt
+python src/run_pipeline.py
