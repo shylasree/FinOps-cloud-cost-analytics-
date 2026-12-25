@@ -66,3 +66,10 @@ Before pushing daily updates, verify dependencies and end-to-end execution:
 ```bash
 pip install -r requirements.txt
 python src/run_pipeline.py
+## Output Artifacts
+After running the full pipeline (`python src/run_pipeline.py`), the following outputs are generated:
+- Processed FOCUS Parquet dataset for fast analytical querying
+- Cost breakdown visualizations created with Matplotlib
+- Anomaly detection results flagging unexpected daily spend spikes
+- Automated Markdown summary report (`reports/finops_summary.md`)
+-
